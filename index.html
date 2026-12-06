@@ -4,65 +4,51 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>My To-Do List</title>
-
-    <!-- Menghubungkan CSS -->
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
     <main class="container">
-
         <header class="header">
-            <p class="subtitle">PRODUCTIVITY APP</p>
             <h1>My To-Do List</h1>
-            <p class="description">
-                Atur kegiatanmu dan selesaikan satu per satu.
-            </p>
+            <p>Atur aktivitasmu, selesaikan satu per satu.</p>
         </header>
 
         <section class="todo-card">
-
-            <h2>Daftar Tugas</h2>
-
-            <!-- Form tambah tugas -->
-            <form id="todoForm" class="input-group">
-
+            <form id="todo-form">
                 <input
                     type="text"
-                    id="taskInput"
+                    id="todo-input"
                     placeholder="Apa yang ingin kamu kerjakan?"
                     autocomplete="off"
+                    required
                 >
-
-                <button type="submit">
-                    + Tambah
-                </button>
-
+                <button type="submit" id="add-button">Tambah</button>
             </form>
 
-            <!-- Pesan validasi -->
-            <p id="errorMessage" class="error-message"></p>
-
-            <!-- Informasi jumlah tugas -->
-            <div class="task-info">
-                <span id="taskCount">0 tugas</span>
-                <span id="completedCount">0 selesai</span>
+            <div class="summary">
+                <span id="task-count">0 tugas</span>
+                <span id="completed-count">0 selesai</span>
             </div>
 
-            <!-- Daftar tugas -->
-            <ul id="taskList" class="task-list"></ul>
+            <div class="filters">
+                <button class="filter-btn active" data-filter="all">Semua</button>
+                <button class="filter-btn" data-filter="active">Aktif</button>
+                <button class="filter-btn" data-filter="completed">Selesai</button>
+            </div>
 
+            <ul id="todo-list"></ul>
+
+            <p id="empty-message" class="empty-message">
+                Belum ada tugas. Yuk, tambahkan tugas pertamamu!
+            </p>
         </section>
 
         <footer>
-            <p>Stay productive. One task at a time.</p>
+            <p>My To-Do List &copy; 2026</p>
         </footer>
-
     </main>
 
-    <!-- Menghubungkan JavaScript -->
     <script src="script.js"></script>
-
 </body>
-  <script src="script.js"></script>
 </html>
