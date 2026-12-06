@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My To-Do List</title>
+
+    <!-- Menghubungkan CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="container">
+
+        <header class="header">
+            <p class="subtitle">PRODUCTIVITY APP</p>
+            <h1>My To-Do List</h1>
+            <p class="description">
+                Atur kegiatanmu dan selesaikan satu per satu.
+            </p>
+        </header>
+
+        <section class="todo-card">
+
+            <h2>Daftar Tugas</h2>
+
+            <!-- Form tambah tugas -->
+            <form id="todoForm" class="input-group">
+
+                <input
+                    type="text"
+                    id="taskInput"
+                    placeholder="Apa yang ingin kamu kerjakan?"
+                    autocomplete="off"
+                >
+
+                <button type="submit">
+                    + Tambah
+                </button>
+
+            </form>
+
+            <!-- Pesan validasi -->
+            <p id="errorMessage" class="error-message"></p>
+
+            <!-- Informasi jumlah tugas -->
+            <div class="task-info">
+                <span id="taskCount">0 tugas</span>
+                <span id="completedCount">0 selesai</span>
+            </div>
+
+            <!-- Daftar tugas -->
+            <ul id="taskList" class="task-list"></ul>
+
+        </section>
+
+        <footer>
+            <p>Stay productive. One task at a time.</p>
+        </footer>
+
+    </main>
+
+    <!-- Menghubungkan JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+  <script src="script.js"></script>
+</html>
